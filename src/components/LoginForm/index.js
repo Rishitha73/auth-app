@@ -19,7 +19,7 @@ class LoginForm extends Component {
   submitTrue = () => {
     const {history} = this.props
 
-    history.replace('/home')
+    history.replace('/')
   }
 
   submitForm = async event => {

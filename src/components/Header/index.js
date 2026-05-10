@@ -17,7 +17,7 @@ class Header extends Component {
 
           <ul className="links-container">
             <li>
-              <Link className="link-item" to="/home">
+              <Link className="link-item" to="/">
                 Home
               </Link>
             </li>
@@ -44,7 +44,7 @@ class Header extends Component {
 
         <ul className="mobile-nav">
           <li>
-            <Link to="/home">
+            <Link to="/">
               <img
                 className="mobile-icon"
                 src="https://assets.ccbp.in/frontend/react-js/nxt-trendz-home-icon.png"
